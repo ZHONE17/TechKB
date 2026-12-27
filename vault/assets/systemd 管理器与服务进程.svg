@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="584" viewBox="0 0 600 584" role="img" aria-labelledby="title desc">
+<title id="title">谁管理进程，谁记录日志</title>
+<desc id="desc">systemctl 向系统管理器发请求。管理器依据 Unit 管理服务进程。服务输出可交给 journald，供 journalctl 查询。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 1L6 4L0 7Z" fill="#405f76"/></marker></defs>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#173249;font-size:20px}.label{font-size:22px;font-weight:bold}.note{font-size:18px;fill:#365467}.flow{fill:none;stroke:#405f76;stroke-width:2.5;marker-end:url(#arrow)}</style>
+<rect width="600" height="584" fill="#f2f6f9" rx="18"/>
+<rect x="24" y="22" width="6" height="24" rx="3" fill="#08766c"/>
+<text x="44" y="42" class="label">谁管理进程，谁记录日志</text>
+<g text-anchor="middle">
+<g fill="#fff" stroke="#93abbc" stroke-width="1.6">
+<rect x="24" y="70" width="264" height="82" rx="12"/>
+<rect x="312" y="70" width="264" height="82" rx="12"/>
+<rect x="24" y="196" width="552" height="74" rx="12" fill="#dceefb" stroke="#4578a2"/>
+<rect x="24" y="318" width="552" height="104" rx="12" fill="#def3ed" stroke="#368477"/>
+<rect x="24" y="474" width="264" height="84" rx="12"/>
+<rect x="312" y="474" width="264" height="84" rx="12"/>
+</g>
+<text x="156" y="102" class="label">systemctl</text>
+<text x="156" y="132">请求启动或查询状态</text>
+<text x="444" y="102" class="label">Unit 文件</text>
+<text x="444" y="132">提供配置与依赖</text>
+<path d="M156 152 V194" class="flow"/>
+<path d="M444 152 V194" class="flow"/>
+<text x="300" y="227" class="label">系统管理器 systemd（PID 1）</text>
+<text x="300" y="255">安排启动任务，跟踪服务状态</text>
+<path d="M300 270 V316" class="flow"/>
+<text x="365" y="301" class="note">启动与监管</text>
+<text x="300" y="351" class="label">服务控制组（cgroup）</text>
+<text x="300" y="381">Java 主进程及其派生的进程</text>
+<text x="300" y="408" class="note">MainPID 指向其中的主进程</text>
+<path d="M156 422 V472" class="flow"/>
+<text x="273" y="454" class="note">当输出接入日志时</text>
+<text x="156" y="507" class="label">systemd-journald</text>
+<text x="156" y="537">收集并保存日志</text>
+<path d="M288 516 H310" class="flow"/>
+<text x="444" y="507" class="label">journalctl</text>
+<text x="444" y="537">按服务和时间检索</text>
+</g>
+</svg>

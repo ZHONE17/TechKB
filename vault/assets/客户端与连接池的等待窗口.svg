@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="424" viewBox="0 0 600 424" role="img" aria-label="客户端与连接池的等待窗口">
+<title>客户端与连接池的等待窗口</title>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#516b82"/></marker></defs>
+<style>text{font-family:"Microsoft YaHei", "Noto Sans CJK SC", sans-serif;fill:#173249}</style>
+<rect width="600" height="424" rx="18" fill="#f2f6f9"/>
+<rect x="24" y="22" width="6" height="24" rx="3" fill="#08766c"/>
+<text x="44" y="42" font-size="23" font-weight="bold">客户端与连接池的等待窗口</text>
+<rect x="26" y="66" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="98" font-size="21" font-weight="bold">请求进入业务接口</text>
+<text text-anchor="middle" x="300" y="127" font-size="18">数据库不可用，应用尝试从连接池取连接</text>
+<path d="M300 146 V163 H154 V179" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<path d="M300 146 V163 H446 V179" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="19" y="182" width="270" height="80" rx="12" fill="#def3ef" stroke="#32867c" stroke-width="1.7"/>
+<text text-anchor="middle" x="154" y="214" font-size="21" font-weight="bold">客户端总时限</text>
+<text text-anchor="middle" x="154" y="243" font-size="18">约 10 秒，curl 返回 28</text>
+<rect x="311" y="182" width="270" height="80" rx="12" fill="#fef0d9" stroke="#b57d27" stroke-width="1.7"/>
+<text text-anchor="middle" x="446" y="214" font-size="21" font-weight="bold">连接池等待上限</text>
+<text text-anchor="middle" x="446" y="243" font-size="18">约 30 秒，应用记录超时</text>
+<path d="M154 262 V279 H154 V295" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<path d="M446 262 V279 H446 V295" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="19" y="298" width="270" height="80" rx="12" fill="#def3ef" stroke="#32867c" stroke-width="1.7"/>
+<text text-anchor="middle" x="154" y="330" font-size="21" font-weight="bold">客户端停止等待</text>
+<text text-anchor="middle" x="154" y="359" font-size="18">未取得 HTTP 504 证据</text>
+<rect x="311" y="298" width="270" height="80" rx="12" fill="#fef0d9" stroke="#b57d27" stroke-width="1.7"/>
+<text text-anchor="middle" x="446" y="330" font-size="21" font-weight="bold">查同窗口应用日志</text>
+<text text-anchor="middle" x="446" y="359" font-size="18">核对池状态与数据库</text>
+</svg>

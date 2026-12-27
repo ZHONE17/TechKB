@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="424" viewBox="0 0 600 424" role="img" aria-label="Compose 内部调用与主机入口">
+<title>Compose 内部调用与主机入口</title>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#516b82"/></marker></defs>
+<style>text{font-family:"Microsoft YaHei", "Noto Sans CJK SC", sans-serif;fill:#173249}</style>
+<rect width="600" height="424" rx="18" fill="#f2f6f9"/>
+<rect x="24" y="22" width="6" height="24" rx="3" fill="#08766c"/>
+<text x="44" y="42" font-size="23" font-weight="bold">Compose 内部调用与主机入口</text>
+<rect x="26" y="66" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="98" font-size="21" font-weight="bold">Ubuntu 回环入口</text>
+<text text-anchor="middle" x="300" y="127" font-size="18">127.0.0.1:8085</text>
+<path d="M300 146 V163 H300 V179" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="182" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="214" font-size="21" font-weight="bold">app 容器 · 8084</text>
+<text text-anchor="middle" x="300" y="243" font-size="18">同一项目网络中按服务名解析</text>
+<path d="M300 262 V279 H154 V295" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<path d="M300 262 V279 H446 V295" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="19" y="298" width="270" height="80" rx="12" fill="#def3ef" stroke="#32867c" stroke-width="1.7"/>
+<text text-anchor="middle" x="154" y="330" font-size="21" font-weight="bold">mysql:3306</text>
+<text text-anchor="middle" x="154" y="359" font-size="18">数据库服务</text>
+<rect x="311" y="298" width="270" height="80" rx="12" fill="#fef0d9" stroke="#b57d27" stroke-width="1.7"/>
+<text text-anchor="middle" x="446" y="330" font-size="21" font-weight="bold">redis:6379</text>
+<text text-anchor="middle" x="446" y="359" font-size="18">缓存服务</text>
+</svg>

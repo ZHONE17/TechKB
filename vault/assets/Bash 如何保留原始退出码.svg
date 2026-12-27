@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="540" viewBox="0 0 600 540" role="img" aria-label="Bash 如何保留原始退出码">
+<title>Bash 如何保留原始退出码</title>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#516b82"/></marker></defs>
+<style>text{font-family:"Microsoft YaHei", "Noto Sans CJK SC", sans-serif;fill:#173249}</style>
+<rect width="600" height="540" rx="18" fill="#f2f6f9"/>
+<rect x="24" y="22" width="6" height="24" rx="3" fill="#08766c"/>
+<text x="44" y="42" font-size="23" font-weight="bold">Bash 如何保留原始退出码</text>
+<rect x="26" y="66" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="98" font-size="21" font-weight="bold">执行关键命令</text>
+<text text-anchor="middle" x="300" y="127" font-size="18">直接用 if 判断原命令</text>
+<path d="M300 146 V163 H154 V179" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<path d="M300 146 V163 H446 V179" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="19" y="182" width="270" height="80" rx="12" fill="#def3ef" stroke="#32867c" stroke-width="1.7"/>
+<text text-anchor="middle" x="154" y="214" font-size="21" font-weight="bold">成功 · 状态 0</text>
+<text text-anchor="middle" x="154" y="243" font-size="18">继续验证产物</text>
+<rect x="311" y="182" width="270" height="80" rx="12" fill="#fef0d9" stroke="#b57d27" stroke-width="1.7"/>
+<text text-anchor="middle" x="446" y="214" font-size="21" font-weight="bold">失败 · 非零</text>
+<text text-anchor="middle" x="446" y="243" font-size="18">立即保存 rc=$?</text>
+<path d="M154 262 V279 H154 V295" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<path d="M446 262 V279 H446 V295" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="19" y="298" width="270" height="80" rx="12" fill="#def3ef" stroke="#32867c" stroke-width="1.7"/>
+<text text-anchor="middle" x="154" y="330" font-size="21" font-weight="bold">验收通过后</text>
+<text text-anchor="middle" x="154" y="359" font-size="18">才允许后续步骤</text>
+<rect x="311" y="298" width="270" height="80" rx="12" fill="#fef0d9" stroke="#b57d27" stroke-width="1.7"/>
+<text text-anchor="middle" x="446" y="330" font-size="21" font-weight="bold">记录失败并告警</text>
+<text text-anchor="middle" x="446" y="359" font-size="18">跳过依赖步骤</text>
+<path d="M154 378 V395 H154 V411" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<path d="M446 378 V395 H446 V411" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="19" y="414" width="270" height="80" rx="12" fill="#def3ef" stroke="#32867c" stroke-width="1.7"/>
+<text text-anchor="middle" x="154" y="446" font-size="21" font-weight="bold">返回最终处理结果</text>
+<text text-anchor="middle" x="154" y="475" font-size="18">各步骤都成功才返回 0</text>
+<rect x="311" y="414" width="270" height="80" rx="12" fill="#fef0d9" stroke="#b57d27" stroke-width="1.7"/>
+<text text-anchor="middle" x="446" y="446" font-size="21" font-weight="bold">返回原始失败状态</text>
+<text text-anchor="middle" x="446" y="475" font-size="18">exit &quot;$rc&quot;</text>
+</svg>

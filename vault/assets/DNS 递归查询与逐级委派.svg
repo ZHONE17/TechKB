@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="656" viewBox="0 0 600 656" role="img" aria-label="DNS 递归查询与逐级委派">
+<title>DNS 递归查询与逐级委派</title>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#516b82"/></marker></defs>
+<style>text{font-family:"Microsoft YaHei", "Noto Sans CJK SC", sans-serif;fill:#173249}</style>
+<rect width="600" height="656" rx="18" fill="#f2f6f9"/>
+<rect x="24" y="22" width="6" height="24" rx="3" fill="#08766c"/>
+<text x="44" y="42" font-size="23" font-weight="bold">DNS 递归查询与逐级委派</text>
+<rect x="26" y="66" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="98" font-size="21" font-weight="bold">客户端向递归解析器提问</text>
+<text text-anchor="middle" x="300" y="127" font-size="18">示例：通过 UDP 53 查询 www.example.com. 的 A 记录</text>
+<path d="M300 146 V163 H300 V179" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="182" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="214" font-size="21" font-weight="bold">解析器检查缓存</text>
+<text text-anchor="middle" x="300" y="243" font-size="18">命中则直接应答，以下为未命中路径</text>
+<path d="M300 262 V279 H300 V295" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="298" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="330" font-size="21" font-weight="bold">解析器询问根服务器</text>
+<text text-anchor="middle" x="300" y="359" font-size="18">取得 .com 的委派信息</text>
+<path d="M300 378 V395 H300 V411" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="414" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="446" font-size="21" font-weight="bold">解析器询问 .com 服务器</text>
+<text text-anchor="middle" x="300" y="475" font-size="18">取得 example.com 的委派信息</text>
+<path d="M300 494 V511 H300 V527" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="530" width="548" height="80" rx="12" fill="#def3ef" stroke="#32867c" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="562" font-size="21" font-weight="bold">解析器询问权威服务器</text>
+<text text-anchor="middle" x="300" y="591" font-size="18">应答截断可改用 TCP 53，再缓存并答复客户端</text>
+</svg>

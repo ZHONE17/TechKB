@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="656" viewBox="0 0 600 656" role="img" aria-label="systemd 启动阶段与失败位置">
+<title>systemd 启动阶段与失败位置</title>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#516b82"/></marker></defs>
+<style>text{font-family:"Microsoft YaHei", "Noto Sans CJK SC", sans-serif;fill:#173249}</style>
+<rect width="600" height="656" rx="18" fill="#f2f6f9"/>
+<rect x="24" y="22" width="6" height="24" rx="3" fill="#08766c"/>
+<text x="44" y="42" font-size="23" font-weight="bold">systemd 启动阶段与失败位置</text>
+<rect x="26" y="66" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="98" font-size="21" font-weight="bold">读取单元和依赖</text>
+<text text-anchor="middle" x="300" y="127" font-size="18">确认实际生效的定义与覆盖项</text>
+<path d="M300 146 V163 H300 V179" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="182" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="214" font-size="21" font-weight="bold">准备运行环境</text>
+<text text-anchor="middle" x="300" y="243" font-size="18">切换工作目录失败时查 200/CHDIR</text>
+<path d="M300 262 V279 H300 V295" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="298" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="330" font-size="21" font-weight="bold">执行启动程序</text>
+<text text-anchor="middle" x="300" y="359" font-size="18">程序或解释器不可执行（203/EXEC）</text>
+<path d="M300 378 V395 H300 V411" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="414" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="446" font-size="21" font-weight="bold">应用初始化并绑定端口</text>
+<text text-anchor="middle" x="300" y="475" font-size="18">地址占用可能出现 BindException</text>
+<path d="M300 494 V511 H300 V527" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="530" width="548" height="80" rx="12" fill="#def3ef" stroke="#32867c" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="562" font-size="21" font-weight="bold">验证真实请求</text>
+<text text-anchor="middle" x="300" y="591" font-size="18">检查响应内容和依赖，确认业务恢复</text>
+</svg>

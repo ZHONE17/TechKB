@@ -1,0 +1,31 @@
+# Obsidian 本机配置
+.obsidian/
+
+# 缓存与临时文件
+.cache/
+__pycache__/
+*.tmp
+*.temp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# 本机敏感配置与密钥
+.env
+.env.*
+*.local
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# 防止误纳入建设输入和私有区域
+/TechKB-Local/
+/TechKB_建设与持续演进总计划_V1.0.md
+/TechKB_初始化与实施任务.md
+/一：知识学习*.zip

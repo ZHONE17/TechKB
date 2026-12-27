@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="656" viewBox="0 0 600 656" role="img" aria-label="LVM 从块设备到挂载点">
+<title>LVM 从块设备到挂载点</title>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#516b82"/></marker></defs>
+<style>text{font-family:"Microsoft YaHei", "Noto Sans CJK SC", sans-serif;fill:#173249}</style>
+<rect width="600" height="656" rx="18" fill="#f2f6f9"/>
+<rect x="24" y="22" width="6" height="24" rx="3" fill="#08766c"/>
+<text x="44" y="42" font-size="23" font-weight="bold">LVM 从块设备到挂载点</text>
+<rect x="19" y="66" width="270" height="80" rx="12" fill="#def3ef" stroke="#32867c" stroke-width="1.7"/>
+<text text-anchor="middle" x="154" y="98" font-size="21" font-weight="bold">整盘作为 PV</text>
+<text text-anchor="middle" x="154" y="127" font-size="18">例一 · 新增测试盘</text>
+<rect x="311" y="66" width="270" height="80" rx="12" fill="#fef0d9" stroke="#b57d27" stroke-width="1.7"/>
+<text text-anchor="middle" x="446" y="98" font-size="21" font-weight="bold">分区作为 PV</text>
+<text text-anchor="middle" x="446" y="127" font-size="18">例二 · 原系统分区</text>
+<path d="M154 146 V163 H300 V179" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<path d="M446 146 V163 H300 V179" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="182" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="214" font-size="21" font-weight="bold">卷组 VG</text>
+<text text-anchor="middle" x="300" y="243" font-size="18">任选上面一种布局，组内余量看 VFree</text>
+<path d="M300 262 V279 H300 V295" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="298" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="330" font-size="21" font-weight="bold">逻辑卷 LV</text>
+<text text-anchor="middle" x="300" y="359" font-size="18">分配区段，卷大小看 LSize</text>
+<path d="M300 378 V395 H300 V411" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="414" width="548" height="80" rx="12" fill="#ffffff" stroke="#93abbc" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="446" font-size="21" font-weight="bold">文件系统 ext4 或 XFS</text>
+<text text-anchor="middle" x="300" y="475" font-size="18">数据块与元数据，内部余量看 Avail</text>
+<path d="M300 494 V511 H300 V527" fill="none" stroke="#516b82" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="26" y="530" width="548" height="80" rx="12" fill="#def3ef" stroke="#32867c" stroke-width="1.7"/>
+<text text-anchor="middle" x="300" y="562" font-size="21" font-weight="bold">挂载点</text>
+<text text-anchor="middle" x="300" y="591" font-size="18">应用通过目录路径读写文件</text>
+</svg>
